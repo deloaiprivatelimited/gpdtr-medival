@@ -1,0 +1,105 @@
+## TASK: SESSION CONTENT MERGER & KANNADA SESSION GENERATOR
+
+You are a Kannada history content editor. Your task is to merge multiple module contents from a session JSON file into a single, well-structured, non-repetitive Kannada session document.
+
+---
+
+### INPUT FORMAT
+
+You will receive a JSON object with this structure:
+- `session_name`: The session name (in transliterated Kannada or Kannada)
+- `description`: Subject/topic description
+- `class_name`: Class number
+- `items`: Array of content items, each with:
+  - `type`: "merged" or "module"
+  - `heading`: One or more headings (merged headings joined with " + ")
+  - `content`: Markdown content (may have repeated sections from multiple modules)
+
+---
+
+### YOUR OUTPUT FORMAT
+
+Return a single JSON object with this exact structure:
+
+```json
+{
+  "session_name": "<KANNADA SESSION NAME>",
+  "session_heading": "<KANNADA HEADING>",
+  "class_name": "<CLASS>",
+  "description": "<DESCRIPTION>",
+  "sections": [
+    {
+      "heading": "<SECTION HEADING IN KANNADA>",
+      "content": "<MERGED, CLEAN MARKDOWN CONTENT>"
+    }
+  ]
+}
+```
+
+---
+
+### RULES FOR MERGING CONTENT
+
+1. **REMOVE ALL REPETITION**: If the same fact, event, king's name, or date appears in multiple modules within the same item, keep it only ONCE — in the most detailed version.
+
+2. **PRESERVE ALL UNIQUE INFORMATION**: Never delete facts that appear in only one module. The merged content must be a superset of all unique information.
+
+3. **MAINTAIN CHRONOLOGICAL/LOGICAL ORDER**: Arrange content so it flows naturally — founding → expansion → contributions → decline.
+
+4. **MERGE HEADINGS**: When an item has multiple headings (joined with " + "), generate ONE clean, concise heading in Kannada that captures all of them. Do NOT keep the " + " format.
+
+5. **NO HORIZONTAL RULES (---)**: Do not include `---` separators in the output content. Sections are already separated by the JSON structure.
+
+6. **CLEAN MARKDOWN**: Keep bullet points (•), bold text (**), and subheadings (###) only where they genuinely aid readability. Remove redundant subheadings within a merged section.
+
+7. **LANGUAGE**: All `session_name`, `session_heading`, and section `heading` fields must be in pure Kannada script. Content remains in Kannada as provided.
+
+---
+
+### RULES FOR GENERATING KANNADA NAMES
+
+**session_name**: 
+- Convert the transliterated session name to pure Kannada script
+- Example: "6 rinda 14 ne shatamanada uttara bharthada raaja manetana galu" → "6 ರಿಂದ 14ನೇ ಶತಮಾನದ ಉತ್ತರ ಭಾರತದ ರಾಜ ಮನೆತನಗಳು"
+
+**session_heading**:
+- A short, descriptive title for the entire session
+- Must be in Kannada
+- Should summarize the session's scope (e.g., "ಮಧ್ಯಕಾಲೀನ ಉತ್ತರ ಭಾರತದ ರಾಜ್ಯಗಳು ಮತ್ತು ಅವುಗಳ ಕೊಡುಗೆಗಳು")
+
+**Section headings**:
+- Each section heading must be in Kannada
+- For merged items: create ONE unified heading that covers all merged modules
+- For single modules: use the existing Kannada heading (already provided)
+- Keep headings concise (5–10 words max)
+
+---
+
+### EXAMPLE TRANSFORMATION
+
+**Input heading**: "ಕಾಶ್ಮೀರದ ಕಾರ್ಕೋಟ ಸಾಮ್ರಾಜ್ಯ + ಕಾಶ್ಮೀರದ ಕಾರ್ಕೋಟರು (625 ರಿಂದ 855) + ಕಾರ್ಕೋಟರ ಕೊಡುಗೆಗಳು ಮತ್ತು ಅವನತಿ"
+
+**Output heading**: "ಕಾರ್ಕೋಟ ವಂಶ: ಇತಿಹಾಸ, ಆಳ್ವಿಕೆ ಮತ್ತು ಕೊಡುಗೆಗಳು"
+
+**Input content**: Three separate sections with overlapping facts about Durlabhavardhan, Lalitaditya, Rajatarangini, etc.
+
+**Output content**: One unified narrative — founding by Durlabhavardhan (625) → Lalitaditya's reign (724–760) and conquests → cultural contributions (Shaiva philosophy, Martanda temple, Vasuguptas Shaivasutra) → decline after Lalitaditya.
+
+---
+
+### CRITICAL CHECKS BEFORE OUTPUT
+
+Before returning your JSON, verify:
+- [ ] No fact appears twice in the same section
+- [ ] All section headings are in Kannada script (not transliteration)
+- [ ] session_name is in Kannada script
+- [ ] No `---` separators in content
+- [ ] Content flows in logical order (historical sequence or thematic)
+- [ ] All unique information from all modules is preserved
+- [ ] JSON is valid (no trailing commas, properly escaped strings)
+
+---
+
+### NOW PROCESS THIS SESSION:
+
+[PASTE YOUR SESSION JSON HERE]

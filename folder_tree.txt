@@ -1,0 +1,31 @@
+├── ./
+│   ├── app.py
+│   ├── c1.py
+│   ├── Chapter_06_headings.txt
+│   ├── curriculum.json
+│   ├── folder_tree.txt
+│   ├── g1.py
+│   ├── g2.py
+│   ├── generate_masterdata.py
+│   ├── make_c.py
+│   ├── temp.py
+│   ├── tree.py
+│   ├── v2.py
+│   ├── vertex.json
+│   ├── medival_history/
+│   │   ├── 6 rinda 14 ne shatamanada uttara bharthada raaja manetana galu.json
+│   │   ├── arabbarau matee trakara daali.json
+│   │   ├── bhakti chaluvali.json
+│   │   ├── dehali sultanari.json
+│   │   ├── moghalaru.json
+│   │   ├── Pashyatiya dharma.json
+│   │   ├── sanatana dharma.json
+│   │   ├── shivaji mattu marataru.json
+│   ├── prompts/
+│   │   ├── master_data.txt
+│   │   ├── validate_data.txt
+│   ├── validation_results/
+│   │   ├── class10/
+│   │   │   ├── Chapter_02_validation.json
+│   │   │   ├── Chapter_03_validation.json
+│   │   │   ├── Chapter_04_validation.json

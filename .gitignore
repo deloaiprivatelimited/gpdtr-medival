@@ -1,0 +1,37 @@
+# Ignore all Python files
+
+*.py
+
+# But keep this one
+
+!vfg.py
+!vfg2.py
+
+
+# Ignore virtual environments
+
+venv/
+.venv/
+env/
+ENV/
+gpstr.json
+#Ignore PDFs
+
+*.pdf
+# Python cache
+
+**pycache**/
+*.pyc
+
+# Environment variables
+
+.env
+
+# Logs
+
+*.log
+
+# IDE folders
+
+.vscode/
+.idea/
