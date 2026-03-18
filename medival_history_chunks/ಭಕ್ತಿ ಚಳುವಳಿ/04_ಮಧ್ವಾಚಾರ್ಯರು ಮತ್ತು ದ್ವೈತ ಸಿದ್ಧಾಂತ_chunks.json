@@ -1,0 +1,71 @@
+{
+  "chapter_title": "ಭಕ್ತಿ ಚಳುವಳಿ",
+  "module_id": "MED_ಭಕ್ತಿ_ಚಳುವ_04",
+  "module_title": "ಮಧ್ವಾಚಾರ್ಯರು ಮತ್ತು ದ್ವೈತ ಸಿದ್ಧಾಂತ",
+  "target_exam": "GPSTR",
+  "chunks": [
+    {
+      "chunk_id": "1",
+      "order": 1,
+      "chunk_type": "intro",
+      "script": "ಮಧ್ವಾಚಾರ್ಯರು ಕರ್ನಾಟಕದ ಉಡುಪಿ ಬಳಿಯ ಪಾಜಕ ಗ್ರಾಮದಲ್ಲಿ ಮಧ್ಯಗೇಹ ನಾರಾಯಣ ಭಟ್ಟ ಮತ್ತು ವೇದವತಿ ದಂಪತಿಗಳಿಗೆ ಜನಿಸಿದರು. ಅಚ್ಯುತಪ್ರೇಕ್ಷ ಎಂಬ ಗುರುಗಳಿಂದ ಸನ್ಯಾಸ ದೀಕ್ಷೆ ಪಡೆದ ಅವರು, 'ದ್ವೈತ ಸಿದ್ಧಾಂತ'ವನ್ನು ಪ್ರತಿಪಾದಿಸಿದರು.",
+      "display": {
+        "title": "ಮಧ್ವಾಚಾರ್ಯರ ಪರಿಚಯ",
+        "markdown": "ಮಧ್ವಾಚಾರ್ಯರು ಪಾಜಕ ಗ್ರಾಮದಲ್ಲಿ ಜನಿಸಿದರು.\nಅಚ್ಯುತಪ್ರೇಕ್ಷರಿಂದ ಸನ್ಯಾಸ ದೀಕ್ಷೆ ಪಡೆದರು.\n'ದ್ವೈತ ಸಿದ್ಧಾಂತ'ವನ್ನು ಪ್ರತಿಪಾದಿಸಿದರು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "2",
+      "order": 2,
+      "chunk_type": "concept_explanation",
+      "script": "ದ್ವೈತ ಸಿದ್ಧಾಂತದ ಪ್ರಕಾರ, 'ಜೀವ' ಮತ್ತು 'ಪರಮಾತ್ಮ' ಬೇರೆ ಬೇರೆ. ಜಗತ್ತು ಮಾಯೆಯಲ್ಲ, ಅದು ಪರಮಾತ್ಮನಷ್ಟೇ ಸತ್ಯ. ಪರಮಾತ್ಮ ಮತ್ತು ಜೀವಿಗಳ ನಡುವೆ ಸ್ವಾಮಿ-ಸೇವಕ ಸಂಬಂಧವಿದೆ. ವಿಷ್ಣು ಅಥವಾ ನಾರಾಯಣನೇ ಸರ್ವೋತ್ತಮ ದೈವ. ವಿಷ್ಣುವನ್ನು ಭಕ್ತಿಯಿಂದ ಪೂಜಿಸುವುದರಿಂದ ಮುಕ್ತಿ ಸಾಧ್ಯ ಎಂದು ಅವರು ತಿಳಿಸಿದರು.",
+      "display": {
+        "title": "ದ್ವೈತ ಸಿದ್ಧಾಂತದ ಮೂಲಭೂತ ತತ್ವಗಳು",
+        "markdown": "'ಜೀವ' ಮತ್ತು 'ಪರಮಾತ್ಮ' ಬೇರೆ ಬೇರೆ.\nಜಗತ್ತು ಮಾಯೆಯಲ್ಲ, ಅದು ಪರಮಾತ್ಮನಷ್ಟೇ ಸತ್ಯ.\nಪರಮಾತ್ಮ ಮತ್ತು ಜೀವಿಗಳ ನಡುವೆ ಸ್ವಾಮಿ-ಸೇವಕ ಸಂಬಂಧ.\nವಿಷ್ಣುವನ್ನು ಭಕ್ತಿಯಿಂದ ಪೂಜಿಸುವುದರಿಂದ ಮುಕ್ತಿ ಸಾಧ್ಯ.",
+        "equations": []
+      },
+      "visual": {
+        "type": "placeholder",
+        "alt_text": "ದ್ವೈತ ಸಿದ್ಧಾಂತದ ರಚನಾತ್ಮಕ ಚಿತ್ರಣ",
+        "detailed_description": "Hierarchy diagram: At the top, 'ಪರಮಾತ್ಮ (ವಿಷ್ಣು/ನಾರಾಯಣ)' node. Below, two separate branches: one labeled 'ಜೀವ' and another labeled 'ಜಗತ್ತು'. An arrow from 'ಜೀವ' to 'ಪರಮಾತ್ಮ' labeled 'ಸ್ವಾಮಿ-ಸೇವಕ ಸಂಬಂಧ'. A note indicating 'ಜಗತ್ತು ಪರಮಾತ್ಮನಷ್ಟೇ ಸತ್ಯ'.",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_right_visual",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "3",
+      "order": 3,
+      "chunk_type": "structure_explanation",
+      "script": "ಉಡುಪಿಯಲ್ಲಿ ಶ್ರೀ ಕೃಷ್ಣನ ವಿಗ್ರಹವನ್ನು ಪ್ರತಿಷ್ಠಾಪಿಸಿ, ಅದರ ಪೂಜೆಗಾಗಿ 'ಅಷ್ಟಮಠ'ಗಳನ್ನು ಸ್ಥಾಪಿಸಿದರು. ಯತಿಗಳು ಸರದಿಯಂತೆ ಪೂಜೆ ಮಾಡುವ 'ಪರ್ಯಾಯ' ಪದ್ಧತಿಯನ್ನು ಜಾರಿಗೆ ತಂದರು. ಇವರ ಪ್ರಮುಖ ಕೃತಿಗಳೆಂದರೆ ಗೀತಾಭಾಷ್ಯ, ಮಹಾಭಾರತ ತಾತ್ಪರ್ಯ ನಿರ್ಣಯ, ಮತ್ತು ವಿಷ್ಣು ತತ್ವ ನಿರ್ಣಯ. ಪದ್ಮನಾಭ ತೀರ್ಥರು ಮತ್ತು ನರಹರಿ ತೀರ್ಥರು ಇವರ ಪ್ರಮುಖ ಶಿಷ್ಯರು.",
+      "display": {
+        "title": "ಉಡುಪಿಯ ಧಾರ್ಮಿಕ ವ್ಯವಸ್ಥೆ ಮತ್ತು ಕೃತಿಗಳು",
+        "markdown": "ಉಡುಪಿಯಲ್ಲಿ ಶ್ರೀ ಕೃಷ್ಣನ ವಿಗ್ರಹ ಪ್ರತಿಷ್ಠಾಪನೆ.\n'ಅಷ್ಟಮಠ'ಗಳ ಸ್ಥಾಪನೆ.\n'ಪರ್ಯಾಯ' ಪದ್ಧತಿ ಜಾರಿಗೆ ತಂದರು.\nಪ್ರಮುಖ ಕೃತಿಗಳು: ಗೀತಾಭಾಷ್ಯ, ಮಹಾಭಾರತ ತಾತ್ಪರ್ಯ ನಿರ್ಣಯ, ವಿಷ್ಣು ತತ್ವ ನಿರ್ಣಯ.",
+        "equations": []
+      },
+      "visual": {
+        "type": "placeholder",
+        "alt_text": "ಉಡುಪಿಯ ಧಾರ್ಮಿಕ ವ್ಯವಸ್ಥೆಯ ರಚನೆ",
+        "detailed_description": "Flow diagram: 'ಶ್ರೀ ಕೃಷ್ಣನ ವಿಗ್ರಹ' at the center. Eight branches radiating out, each labeled 'ಅಷ್ಟಮಠ'. A circular arrow around the center indicating 'ಪರ್ಯಾಯ' ಪದ್ಧತಿ (rotation of worship among mathas). List of major works and disciples at the bottom.",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_right_visual",
+      "animation": {
+        "pause_after": 0.5
+      }
+    }
+  ]
+}

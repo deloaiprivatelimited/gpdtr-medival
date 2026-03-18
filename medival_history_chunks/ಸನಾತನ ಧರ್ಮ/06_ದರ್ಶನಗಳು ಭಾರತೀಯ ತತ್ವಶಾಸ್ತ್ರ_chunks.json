@@ -1,0 +1,71 @@
+{
+  "chapter_title": "ಸನಾತನ ಧರ್ಮ",
+  "module_id": "MED_ಸನಾತನ_ಧರ್ಮ_06",
+  "module_title": "ದರ್ಶನಗಳು: ಭಾರತೀಯ ತತ್ವಶಾಸ್ತ್ರ",
+  "target_exam": "GPSTR",
+  "chunks": [
+    {
+      "chunk_id": "1",
+      "order": 1,
+      "chunk_type": "intro",
+      "script": "ದರ್ಶನಗಳು ಭಾರತೀಯ ತತ್ವಶಾಸ್ತ್ರದ ಆಧಾರಸ್ತಂಭಗಳಾಗಿವೆ. ಇವುಗಳನ್ನು ವೇದದ ಪ್ರಾಮಾಣ್ಯವನ್ನು ಒಪ್ಪುವ 'ಆಸ್ತಿಕ' ಮತ್ತು ಒಪ್ಪದ 'ನಾಸ್ತಿಕ' ಎಂದು ವಿಂಗಡಿಸಲಾಗಿದೆ.",
+      "display": {
+        "title": "ಭಾರತೀಯ ತತ್ವಶಾಸ್ತ್ರದ ದರ್ಶನಗಳು",
+        "markdown": "ದರ್ಶನಗಳು ಭಾರತೀಯ ತತ್ವಶಾಸ್ತ್ರದ ಆಧಾರಸ್ತಂಭಗಳಾಗಿವೆ.\nವೇದದ ಪ್ರಾಮಾಣ್ಯವನ್ನು ಒಪ್ಪುವ 'ಆಸ್ತಿಕ' ಮತ್ತು ಒಪ್ಪದ 'ನಾಸ್ತಿಕ' ಎಂದು ವಿಂಗಡಿಸಲಾಗಿದೆ.",
+        "equations": []
+      },
+      "visual": {
+        "type": "placeholder",
+        "alt_text": "ಆಸ್ತಿಕ ಮತ್ತು ನಾಸ್ತಿಕ ದರ್ಶನಗಳ ವಿಂಗಡಣೆ",
+        "detailed_description": "Classification tree showing 'ಆಸ್ತಿಕ' (accepts Vedas) and 'ನಾಸ್ತಿಕ' (does not accept Vedas) as two branches under 'ದರ್ಶನಗಳು'.",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_right_visual",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "2",
+      "order": 2,
+      "chunk_type": "structure_explanation",
+      "script": "ವೇದಗಳನ್ನು ಒಪ್ಪುವ ಆರು ಪ್ರಮುಖ ದರ್ಶನಗಳೆಂದರೆ ನ್ಯಾಯ, ವೈಶೇಷಿಕ, ಯೋಗ, ಸಾಂಖ್ಯ, ಪೂರ್ವ ಮೀಮಾಂಸಾ ಮತ್ತು ಉತ್ತರ ಮೀಮಾಂಸಾ.",
+      "display": {
+        "title": "ಆರು ಪ್ರಮುಖ ಆಸ್ತಿಕ ದರ್ಶನಗಳು",
+        "markdown": "ನ್ಯಾಯ, ವೈಶೇಷಿಕ, ಯೋಗ, ಸಾಂಖ್ಯ, ಪೂರ್ವ ಮೀಮಾಂಸಾ ಮತ್ತು ಉತ್ತರ ಮೀಮಾಂಸಾ.",
+        "equations": []
+      },
+      "visual": {
+        "type": "placeholder",
+        "alt_text": "ಆರು ಆಸ್ತಿಕ ದರ್ಶನಗಳ ಪಟ್ಟಿ",
+        "detailed_description": "List or flow showing the six Astika philosophies: ನ್ಯಾಯ, ವೈಶೇಷಿಕ, ಯೋಗ, ಸಾಂಖ್ಯ, ಪೂರ್ವ ಮೀಮಾಂಸಾ, ಉತ್ತರ ಮೀಮಾಂಸಾ.",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_right_visual",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "3",
+      "order": 3,
+      "chunk_type": "concept_explanation",
+      "script": "ಜೈನ, ಬೌದ್ಧ ಮತ್ತು ಚಾರ್ವಾಕ ದರ್ಶನಗಳು ವೇದಗಳನ್ನು ಪ್ರಮಾಣವೆಂದು ಒಪ್ಪದ ಕಾರಣ, ಅವನ್ನು ಅವೈದಿಕ ನಾಸ್ತಿಕ ದರ್ಶನಗಳೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.",
+      "display": {
+        "title": "ಅವೈದಿಕ ನಾಸ್ತಿಕ ದರ್ಶನಗಳು",
+        "markdown": "ಜೈನ, ಬೌದ್ಧ ಮತ್ತು ಚಾರ್ವಾಕ ದರ್ಶನಗಳು ವೇದಗಳನ್ನು ಪ್ರಮಾಣವೆಂದು ಒಪ್ಪುವುದಿಲ್ಲ.\nಅವುಗಳನ್ನು ಅವೈದಿಕ ನಾಸ್ತಿಕ ದರ್ಶನಗಳೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.",
+        "equations": []
+      },
+      "visual": {
+        "type": "placeholder",
+        "alt_text": "ನಾಸ್ತಿಕ ದರ್ಶನಗಳ ಪಟ್ಟಿ",
+        "detailed_description": "List showing Jain, Buddhist, and Charvaka as Nastika philosophies that do not accept the authority of the Vedas.",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_right_visual",
+      "animation": {
+        "pause_after": 0.5
+      }
+    }
+  ]
+}

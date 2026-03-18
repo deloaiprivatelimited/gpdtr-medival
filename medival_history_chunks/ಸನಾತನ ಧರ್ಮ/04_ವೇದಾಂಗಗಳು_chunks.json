@@ -1,0 +1,71 @@
+{
+  "chapter_title": "ಸನಾತನ ಧರ್ಮ",
+  "module_id": "MED_ಸನಾತನ_ಧರ್ಮ_04",
+  "module_title": "ವೇದಾಂಗಗಳು",
+  "target_exam": "GPSTR",
+  "chunks": [
+    {
+      "chunk_id": "1",
+      "order": 1,
+      "chunk_type": "intro",
+      "script": "ವೇದಗಳ ಸರಿಯಾದ ಉಚ್ಚಾರಣೆ ಮತ್ತು ಪ್ರಯೋಗಕ್ಕಾಗಿ ರೂಪಿಸಲಾದ ಆರು ಸಹಾಯಕ ಶಾಸ್ತ್ರಗಳೇ ವೇದಾಂಗಗಳು.",
+      "display": {
+        "title": "ವೇದಾಂಗಗಳ ಪರಿಚಯ",
+        "markdown": "ವೇದಗಳ ಸರಿಯಾದ ಉಚ್ಚಾರಣೆ ಮತ್ತು ಪ್ರಯೋಗಕ್ಕಾಗಿ ರೂಪಿಸಲಾದ ಆರು ಸಹಾಯಕ ಶಾಸ್ತ್ರಗಳೇ ವೇದಾಂಗಗಳು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "2",
+      "order": 2,
+      "chunk_type": "definition",
+      "script": "ಅವುಗಳೆಂದರೆ, ಶಿಕ್ಷಾ ಅಂದರೆ ಉಚ್ಚಾರಣೆ, ಕಲ್ಪ ಅಂದರೆ ಯಜ್ಞ ವಿಧಾನ, ನಿರುಕ್ತ ಅಂದರೆ ಶಬ್ದಾರ್ಥ ನಿರ್ಣಯ, ಜ್ಯೋತಿಷ್ಯ, ವ್ಯಾಕರಣ, ಮತ್ತು ಛಂದಸ್ಸು.",
+      "display": {
+        "title": "ವೇದಾಂಗಗಳ ಪಟ್ಟಿ",
+        "markdown": "ಶಿಕ್ಷಾ ಅಂದರೆ ಉಚ್ಚಾರಣೆ, ಕಲ್ಪ ಅಂದರೆ ಯಜ್ಞ ವಿಧಾನ, ನಿರುಕ್ತ ಅಂದರೆ ಶಬ್ದಾರ್ಥ ನಿರ್ಣಯ, ಜ್ಯೋತಿಷ್ಯ, ವ್ಯಾಕರಣ, ಮತ್ತು ಛಂದಸ್ಸು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "placeholder",
+        "alt_text": "ವೇದಾಂಗಗಳ ಪಟ್ಟಿ ಮತ್ತು ವರ್ಗೀಕರಣ",
+        "detailed_description": "List of six Vedangas with their respective meanings, possibly as a two-column table: Vedanga name and its meaning.",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_right_visual",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "3",
+      "order": 3,
+      "chunk_type": "concept_explanation",
+      "script": "ಪ್ರತಿಯೊಂದು ವೇದಾಂಗಕ್ಕೂ ತನ್ನದೇ ಆದ ಆಚಾರ್ಯ ಪರಂಪರೆಯ ಇತಿಹಾಸವಿದೆ.",
+      "display": {
+        "title": "ವೇದಾಂಗಗಳ ಪರಂಪರೆ",
+        "markdown": "ಪ್ರತಿಯೊಂದು ವೇದಾಂಗಕ್ಕೂ ತನ್ನದೇ ಆದ ಆಚಾರ್ಯ ಪರಂಪರೆಯ ಇತಿಹಾಸವಿದೆ.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    }
+  ]
+}

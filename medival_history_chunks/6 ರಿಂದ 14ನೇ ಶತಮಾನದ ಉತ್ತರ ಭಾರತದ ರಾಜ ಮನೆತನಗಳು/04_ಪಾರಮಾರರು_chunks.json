@@ -1,0 +1,71 @@
+{
+  "chapter_title": "6 ರಿಂದ 14ನೇ ಶತಮಾನದ ಉತ್ತರ ಭಾರತದ ರಾಜ ಮನೆತನಗಳು",
+  "module_id": "MED_6_ರಿಂದ_14ನ_04",
+  "module_title": "ಪಾರಮಾರರು",
+  "target_exam": "GPSTR",
+  "chunks": [
+    {
+      "chunk_id": "chunk1",
+      "order": 1,
+      "chunk_type": "concept_explanation",
+      "script": "ಪಾರಮಾರ ವಂಶದ ಸ್ಥಾಪಕರು ಉಪೇಂದ್ರ ಕೃಷ್ಣರಾಜ. ಮಾಲ್ವಾದಲ್ಲಿರುವ ಧಾರಾ ಇವರ ರಾಜಧಾನಿಯಾಗಿತ್ತು.",
+      "display": {
+        "title": "ಪಾರಮಾರ ವಂಶದ ಸ್ಥಾಪನೆ",
+        "markdown": "ಪಾರಮಾರ ವಂಶದ ಸ್ಥಾಪಕರು ಉಪೇಂದ್ರ ಕೃಷ್ಣರಾಜ.\nಮಾಲ್ವಾದಲ್ಲಿರುವ ಧಾರಾ ಇವರ ರಾಜಧಾನಿಯಾಗಿತ್ತು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "chunk2",
+      "order": 2,
+      "chunk_type": "event_analysis",
+      "script": "ಈ ವಂಶದ ದೊರೆಯಾದ ಶಿಯಾಕ್, ರಾಷ್ಟ್ರಕೂಟರ ಎರಡನೇ ಕೊಟ್ಟಿಗನನ್ನು ಸೋಲಿಸಿ, ಅವರ ಅಧೀನದಿಂದ ಸ್ವತಂತ್ರನಾದನು.",
+      "display": {
+        "title": "ಶಿಯಾಕ್ ಮತ್ತು ರಾಷ್ಟ್ರಕೂಟರ ವಿರುದ್ಧ ವಿಜಯ",
+        "markdown": "ಈ ವಂಶದ ದೊರೆಯಾದ ಶಿಯಾಕ್, ರಾಷ್ಟ್ರಕೂಟರ ಎರಡನೇ ಕೊಟ್ಟಿಗನನ್ನು ಸೋಲಿಸಿ, ಅವರ ಅಧೀನದಿಂದ ಸ್ವತಂತ್ರನಾದನು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "chunk3",
+      "order": 3,
+      "chunk_type": "concept_explanation",
+      "script": "ಪಾರಮಾರ ಅರಸರು ಅನೇಕ ಕೆರೆಗಳನ್ನು ಮತ್ತು ದೇವಾಲಯಗಳನ್ನು ನಿರ್ಮಿಸಿದರು. ಇವರ ಆಸ್ಥಾನವು ಧನಂಜಯ, ಭಟ್ಟ ಹಲಾಯುಧ, ಧನಿಕ ಮತ್ತು ಪದ್ಮಗುಪ್ತರಂತಹ ವಿದ್ವಾಂಸರಿಗೆ ಆಶ್ರಯ ನೀಡಿತ್ತು.",
+      "display": {
+        "title": "ಪಾರಮಾರರ ಸಾಧನೆಗಳು",
+        "markdown": "ಪಾರಮಾರ ಅರಸರು ಅನೇಕ ಕೆರೆಗಳನ್ನು ಮತ್ತು ದೇವಾಲಯಗಳನ್ನು ನಿರ್ಮಿಸಿದರು.\nಇವರ ಆಸ್ಥಾನವು ಧನಂಜಯ, ಭಟ್ಟ ಹಲಾಯುಧ, ಧನಿಕ ಮತ್ತು ಪದ್ಮಗುಪ್ತರಂತಹ ವಿದ್ವಾಂಸರಿಗೆ ಆಶ್ರಯ ನೀಡಿತ್ತು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    }
+  ]
+}

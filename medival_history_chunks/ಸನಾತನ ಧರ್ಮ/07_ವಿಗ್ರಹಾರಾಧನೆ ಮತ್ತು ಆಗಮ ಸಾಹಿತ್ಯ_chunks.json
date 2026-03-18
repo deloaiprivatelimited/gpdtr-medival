@@ -1,0 +1,92 @@
+{
+  "chapter_title": "ಸನಾತನ ಧರ್ಮ",
+  "module_id": "MED_ಸನಾತನ_ಧರ್ಮ_07",
+  "module_title": "ವಿಗ್ರಹಾರಾಧನೆ ಮತ್ತು ಆಗಮ ಸಾಹಿತ್ಯ",
+  "target_exam": "GPSTR",
+  "chunks": [
+    {
+      "chunk_id": "1",
+      "order": 1,
+      "chunk_type": "concept_explanation",
+      "script": "ವೇದಗಳಲ್ಲಿ ಬ್ರಹ್ಮವನ್ನು ಸಗುಣ, ಅಂದರೆ ನಾಮ-ರೂಪ ಸಹಿತ, ಮತ್ತು ನಿರ್ಗುಣ, ಅಂದರೆ ನಾಮ-ರೂಪ ರಹಿತ ಎಂದು ಎರಡು ರೀತಿಯಲ್ಲಿ ಪರಿಗಣಿಸಲಾಗಿದೆ.",
+      "display": {
+        "title": "ಬ್ರಹ್ಮನ ಎರಡು ರೂಪಗಳು",
+        "markdown": "ಸಗುಣ (ನಾಮ-ರೂಪ ಸಹಿತ), ನಿರ್ಗುಣ (ನಾಮ-ರೂಪ ರಹಿತ)",
+        "equations": []
+      },
+      "visual": {
+        "type": "placeholder",
+        "alt_text": "ಬ್ರಹ್ಮನ ಎರಡು ರೂಪಗಳ ವರ್ಗೀಕರಣ",
+        "detailed_description": "Classification diagram showing Brahma as Saguna (with name and form) and Nirguna (without name and form) as two branches.",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_right_visual",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "2",
+      "order": 2,
+      "chunk_type": "concept_explanation",
+      "script": "ಹೆಸರು ಮತ್ತು ಆಕೃತಿಗಳನ್ನು ಹೊಂದಿರುವ ದೇವತೆಗಳ ಆರಾಧನೆಯು ವೇದಗಳ ಕಾಲದಲ್ಲೇ ಕಂಡುಬರುತ್ತದೆ.",
+      "display": {
+        "title": "ವೇದಗಳಲ್ಲಿ ದೇವತೆಗಳ ಆರಾಧನೆ",
+        "markdown": "ಹೆಸರು ಮತ್ತು ಆಕೃತಿಗಳನ್ನು ಹೊಂದಿರುವ ದೇವತೆಗಳ ಆರಾಧನೆ ವೇದಗಳ ಕಾಲದಲ್ಲೇ ಕಂಡುಬರುತ್ತದೆ.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "3",
+      "order": 3,
+      "chunk_type": "concept_explanation",
+      "script": "ವೇದಗಳನ್ನು ಒಪ್ಪಿಕೊಂಡು ಬೆಳೆದ ಆಗಮ ಸಾಹಿತ್ಯವು ದೇವರ ವಿಗ್ರಹಾರಾಧನೆಗೆ ಹೆಚ್ಚಿನ ಮಹತ್ವ ನೀಡಿತು.",
+      "display": {
+        "title": "ಆಗಮ ಸಾಹಿತ್ಯದ ಮಹತ್ವ",
+        "markdown": "ಆಗಮ ಸಾಹಿತ್ಯವು ದೇವರ ವಿಗ್ರಹಾರಾಧನೆಗೆ ಹೆಚ್ಚಿನ ಮಹತ್ವ ನೀಡಿತು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "4",
+      "order": 4,
+      "chunk_type": "structure_explanation",
+      "script": "ವೈಷ್ಣವ, ಶೈವ ಮತ್ತು ಶಾಕ್ತ ಎಂಬ ಮೂರು ಪ್ರಮುಖ ಆಗಮ ಶಾಖೆಗಳಿವೆ.",
+      "display": {
+        "title": "ಆಗಮ ಶಾಖೆಗಳು",
+        "markdown": "ವೈಷ್ಣವ, ಶೈವ ಮತ್ತು ಶಾಕ್ತ ಎಂಬ ಮೂರು ಪ್ರಮುಖ ಆಗಮ ಶಾಖೆಗಳಿವೆ.",
+        "equations": []
+      },
+      "visual": {
+        "type": "placeholder",
+        "alt_text": "ಮೂರು ಪ್ರಮುಖ ಆಗಮ ಶಾಖೆಗಳ ವರ್ಗೀಕರಣ",
+        "detailed_description": "Classification diagram showing three main Agama branches: Vaishnava, Shaiva, and Shakta.",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_right_visual",
+      "animation": {
+        "pause_after": 0.5
+      }
+    }
+  ]
+}

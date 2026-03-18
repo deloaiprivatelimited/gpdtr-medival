@@ -1,0 +1,92 @@
+{
+  "chapter_title": "ಮೊಘಲರು",
+  "module_id": "MED_ಮೊಘಲರು_04",
+  "module_title": "ಮೊಘಲರ ಆಡಳಿತ ಮತ್ತು ಆರ್ಥಿಕ ವ್ಯವಸ್ಥೆ",
+  "target_exam": "GPSTR",
+  "chunks": [
+    {
+      "chunk_id": "1",
+      "order": 1,
+      "chunk_type": "concept_explanation",
+      "script": "ಮೊಘಲರ ಆಡಳಿತವು ವಂಶಪಾರಂಪರ್ಯದ ನಿರಂಕುಶ ರಾಜಪ್ರಭುತ್ವವಾಗಿತ್ತು. ಚಕ್ರವರ್ತಿಯು 'ಬಾದಶಹ' ಎಂಬ ಬಿರುದನ್ನು ಹೊಂದಿದ್ದು, ಎಲ್ಲಾ ಅಧಿಕಾರಗಳ ಮುಖ್ಯಸ್ಥನಾಗಿದ್ದನು. ಪರ್ಷಿಯನ್ ಆಡಳಿತ ಭಾಷೆಯಾಗಿತ್ತು.",
+      "display": {
+        "title": "ಮೊಘಲರ ಆಡಳಿತದ ಸ್ವರೂಪ",
+        "markdown": "ವಂಶಪಾರಂಪರ್ಯದ ನಿರಂಕುಶ ರಾಜಪ್ರಭುತ್ವ\nಚಕ್ರವರ್ತಿಯು 'ಬಾದಶಹ' ಎಂಬ ಬಿರುದು\nಎಲ್ಲಾ ಅಧಿಕಾರಗಳ ಮುಖ್ಯಸ್ಥ\nಪರ್ಷಿಯನ್ ಆಡಳಿತ ಭಾಷೆ",
+        "equations": []
+      },
+      "visual": {
+        "type": "placeholder",
+        "alt_text": "ಮೊಘಲರ ಆಡಳಿತದ ಶ್ರೇಣಿಕ್ರಮ",
+        "detailed_description": "Hierarchy chart showing: Emperor (Badshah) at the top, all powers centralized, Persian as administrative language.",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_right_visual",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "2",
+      "order": 2,
+      "chunk_type": "structure_explanation",
+      "script": "ಆಡಳಿತದ ಅನುಕೂಲಕ್ಕಾಗಿ ಸಾಮ್ರಾಜ್ಯವನ್ನು ಸುಬಾ ಎಂಬ ಪ್ರಾಂತ, ಸರ್ಕಾರ್ ಎಂಬ ಜಿಲ್ಲೆ ಮತ್ತು ಪರಗಣ ಎಂಬ ತಾಲ್ಲೂಕುಗಳಾಗಿ ವಿಂಗಡಿಸಲಾಗಿತ್ತು. ನಗರಗಳಲ್ಲಿ 'ಕೊತ್ವಾಲ್' ಕಾನೂನು ಸುವ್ಯವಸ್ಥೆಯನ್ನು ನೋಡಿಕೊಳ್ಳುತ್ತಿದ್ದನು.",
+      "display": {
+        "title": "ಮೊಘಲರ ಆಡಳಿತದ ವಿಂಗಡಣೆ",
+        "markdown": "ಸಾಮ್ರಾಜ್ಯವನ್ನು ಸುಬಾ, ಸರ್ಕಾರ್, ಪರಗಣಗಳಾಗಿ ವಿಂಗಡಣೆ\nನಗರಗಳಲ್ಲಿ 'ಕೊತ್ವಾಲ್' ಕಾನೂನು ಸುವ್ಯವಸ್ಥೆ",
+        "equations": []
+      },
+      "visual": {
+        "type": "placeholder",
+        "alt_text": "ಮೊಘಲರ ಆಡಳಿತದ ವಿಂಗಡಣೆ",
+        "detailed_description": "Flowchart: Empire divided into Suba (province) → Sarkar (district) → Pargana (taluk); Kotwal responsible for law and order in cities.",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_right_visual",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "3",
+      "order": 3,
+      "chunk_type": "concept_explanation",
+      "script": "ಕೃಷಿಯು ಪ್ರಮುಖ ಉದ್ಯೋಗವಾಗಿತ್ತು. ರಾಜಾ ತೋದರಮಲ್ಲನು ಜಾರಿಗೆ ತಂದ ಭೂಮಾಪನ ಮತ್ತು ವರ್ಗೀಕರಣ ಆಧಾರಿತ ಕಂದಾಯ ಪದ್ಧತಿಯು ಪ್ರಮುಖ ಸುಧಾರಣೆಯಾಗಿತ್ತು.",
+      "display": {
+        "title": "ಆರ್ಥಿಕ ವ್ಯವಸ್ಥೆ ಮತ್ತು ಸುಧಾರಣೆ",
+        "markdown": "ಕೃಷಿಯು ಪ್ರಮುಖ ಉದ್ಯೋಗ\nಭೂಮಾಪನ ಮತ್ತು ವರ್ಗೀಕರಣ ಆಧಾರಿತ ಕಂದಾಯ ಪದ್ಧತಿ\nರಾಜಾ ತೋದರಮಲ್ಲನ ಸುಧಾರಣೆ",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "4",
+      "order": 4,
+      "chunk_type": "concept_explanation",
+      "script": "ಮೊಘಲರ ಕಾಲದಲ್ಲಿ ಬನಾರಸ್, ಪಾಟ್ನಾ, ಡಾಕಾದಂತಹ ನಗರಗಳು ಹತ್ತಿ ಬಟ್ಟೆ ಕೈಗಾರಿಕೆಗೆ, ಕಾಶ್ಮೀರವು ಶಾಲುಗಳಿಗೆ ಮತ್ತು ಆಗ್ರಾ ಜಮಖಾನಗಳಿಗೆ ಪ್ರಸಿದ್ಧವಾಗಿದ್ದವು. ಭಾರತವು ಏಷ್ಯಾ ಮತ್ತು ಯುರೋಪಿನ ದೇಶಗಳೊಂದಿಗೆ ವ್ಯಾಪಾರ ಸಂಬಂಧವನ್ನು ಹೊಂದಿತ್ತು. ಹತ್ತಿಬಟ್ಟೆ, ಮೆಣಸು, ಅಫೀಮು ಮುಂತಾದ ವಸ್ತುಗಳನ್ನು ರಫ್ತು ಮಾಡುತ್ತಿತ್ತು.",
+      "display": {
+        "title": "ವಾಣಿಜ್ಯ ಮತ್ತು ಕೈಗಾರಿಕೆ",
+        "markdown": "ಬನಾರಸ್, ಪಾಟ್ನಾ, ಡಾಕಾ: ಹತ್ತಿ ಬಟ್ಟೆ ಕೈಗಾರಿಕೆ\nಕಾಶ್ಮೀರ: ಶಾಲುಗಳು\nಆಗ್ರಾ: ಜಮಖಾನಗಳು\nಭಾರತವು ಏಷ್ಯಾ ಮತ್ತು ಯುರೋಪಿನ ದೇಶಗಳೊಂದಿಗೆ ವ್ಯಾಪಾರ\nಹತ್ತಿಬಟ್ಟೆ, ಮೆಣಸು, ಅಫೀಮು ರಫ್ತು",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    }
+  ]
+}

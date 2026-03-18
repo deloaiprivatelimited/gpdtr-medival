@@ -1,0 +1,134 @@
+{
+  "chapter_title": "6 ರಿಂದ 14ನೇ ಶತಮಾನದ ಉತ್ತರ ಭಾರತದ ರಾಜ ಮನೆತನಗಳು",
+  "module_id": "MED_6_ರಿಂದ_14ನ_05",
+  "module_title": "ಚಂದೇಲರು",
+  "target_exam": "GPSTR",
+  "chunks": [
+    {
+      "chunk_id": "chunk1",
+      "order": 1,
+      "chunk_type": "event_analysis",
+      "script": "ಪಾರಮಾರರ ಅವನತಿಯ ನಂತರ ಚಂದೇಲರು ತಮ್ಮ ರಾಜ್ಯವನ್ನು ಸ್ಥಾಪಿಸಿದರು. ಈ ವಂಶದ ಸ್ಥಾಪಕ ನನ್ನುಕ. ಆರಂಭದಲ್ಲಿ ಇವರು ಪ್ರತೀಹಾರರ ಅಧೀನರಾಗಿದ್ದರು.",
+      "display": {
+        "title": "ಚಂದೇಲರ ಸ್ಥಾಪನೆ",
+        "markdown": "ಪಾರಮಾರರ ಅವನತಿಯ ನಂತರ ಚಂದೇಲರು ತಮ್ಮ ರಾಜ್ಯವನ್ನು ಸ್ಥಾಪಿಸಿದರು.\nಈ ವಂಶದ ಸ್ಥಾಪಕ ನನ್ನುಕ.\nಆರಂಭದಲ್ಲಿ ಇವರು ಪ್ರತೀಹಾರರ ಅಧೀನರಾಗಿದ್ದರು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "chunk2",
+      "order": 2,
+      "chunk_type": "concept_explanation",
+      "script": "ಈ ವಂಶದ ಪ್ರಸಿದ್ಧ ರಾಜ ಡಂಗ, ಪ್ರತೀಹಾರರಿಂದ ಸ್ವಾತಂತ್ರ್ಯವನ್ನು ಘೋಷಿಸಿಕೊಂಡು ಅವರ ರಾಜ್ಯದ ಪೂರ್ವ ಭಾಗವನ್ನು ವಶಪಡಿಸಿಕೊಂಡನು. ಪಾಲರು ಮತ್ತು ಆಂಧ್ರರನ್ನು ಸೋಲಿಸಿ ರಾಜ್ಯವನ್ನು ವಿಸ್ತರಿಸಿದನು.",
+      "display": {
+        "title": "ರಾಜ ಡಂಗನ ಸಾಧನೆಗಳು",
+        "markdown": "ಈ ವಂಶದ ಪ್ರಸಿದ್ಧ ರಾಜ ಡಂಗ, ಪ್ರತೀಹಾರರಿಂದ ಸ್ವಾತಂತ್ರ್ಯವನ್ನು ಘೋಷಿಸಿಕೊಂಡು ಅವರ ರಾಜ್ಯದ ಪೂರ್ವ ಭಾಗವನ್ನು ವಶಪಡಿಸಿಕೊಂಡನು.\nಪಾಲರು ಮತ್ತು ಆಂಧ್ರರನ್ನು ಸೋಲಿಸಿ ರಾಜ್ಯವನ್ನು ವಿಸ್ತರಿಸಿದನು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "placeholder",
+        "alt_text": "ಡಂಗನ ವಿಜಯಗಳು ಮತ್ತು ರಾಜ್ಯ ವಿಸ್ತರಣೆ",
+        "detailed_description": "Flowchart showing: 1. ಪ್ರತೀಹಾರರಿಂದ ಸ್ವಾತಂತ್ರ್ಯ ಘೋಷಣೆ → 2. ಪೂರ್ವ ಭಾಗ ವಶಪಡಿಕೆ → 3. ಪಾಲರು ಮತ್ತು ಆಂಧ್ರರ ಮೇಲೆ ವಿಜಯ → 4. ರಾಜ್ಯ ವಿಸ್ತರಣೆ",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_right_visual",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "chunk3",
+      "order": 3,
+      "chunk_type": "event_analysis",
+      "script": "ಹಿಂದೂಷಾಹಿ ರಾಜ ಜಯಪಾಲನಿಗೆ ಮುಸ್ಲಿಮರ ವಿರುದ್ಧ ಸೈನಿಕ ಸಹಾಯವನ್ನು ನೀಡಿದ್ದನು ಮತ್ತು ಮಹಾರಾಜಾಧಿರಾಜ ಎಂಬ ಬಿರುದನ್ನು ಪಡೆದಿದ್ದನು.",
+      "display": {
+        "title": "ಡಂಗನ ರಾಜಕೀಯ ಸಂಬಂಧಗಳು",
+        "markdown": "ಹಿಂದೂಷಾಹಿ ರಾಜ ಜಯಪಾಲನಿಗೆ ಮುಸ್ಲಿಮರ ವಿರುದ್ಧ ಸೈನಿಕ ಸಹಾಯವನ್ನು ನೀಡಿದ್ದನು.\nಮಹಾರಾಜಾಧಿರಾಜ ಎಂಬ ಬಿರುದನ್ನು ಪಡೆದಿದ್ದನು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "chunk4",
+      "order": 4,
+      "chunk_type": "concept_explanation",
+      "script": "ಈ ಮನೆತನದ ಕಾಲದಲ್ಲಿ, ಭವಭೂತಿಯು ಸಂಸ್ಕೃತದಲ್ಲಿ ಮಾಲತೀ ಮಾಧವ, ಉತ್ತರರಾಮಚರಿತ ಮತ್ತು ಮಹಾವೀರ ಚರಿತ ಎಂಬ ಕಾವ್ಯಗಳನ್ನು ರಚಿಸಿದನು.",
+      "display": {
+        "title": "ಸಾಂಸ್ಕೃತಿಕ ಸಾಧನೆಗಳು",
+        "markdown": "ಈ ಮನೆತನದ ಕಾಲದಲ್ಲಿ, ಭವಭೂತಿಯು ಸಂಸ್ಕೃತದಲ್ಲಿ ಮಾಲತೀ ಮಾಧವ, ಉತ್ತರರಾಮಚರಿತ ಮತ್ತು ಮಹಾವೀರ ಚರಿತ ಎಂಬ ಕಾವ್ಯಗಳನ್ನು ರಚಿಸಿದನು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "chunk5",
+      "order": 5,
+      "chunk_type": "concept_explanation",
+      "script": "ರಾಜ ಡಂಗನು ಸ್ವತಃ ವಿದ್ವಾಂಸನಾಗಿದ್ದು ಅನೇಕ ವಿದ್ವಾಂಸರಿಗೆ ಆಶ್ರಯ ನೀಡಿದ್ದನು.",
+      "display": {
+        "title": "ರಾಜ ಡಂಗನ ವೈಯಕ್ತಿಕ ಗುಣಗಳು",
+        "markdown": "ರಾಜ ಡಂಗನು ಸ್ವತಃ ವಿದ್ವಾಂಸನಾಗಿದ್ದು ಅನೇಕ ವಿದ್ವಾಂಸರಿಗೆ ಆಶ್ರಯ ನೀಡಿದ್ದನು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "chunk6",
+      "order": 6,
+      "chunk_type": "event_analysis",
+      "script": "ಅಂತಿಮವಾಗಿ, ಖಿಲ್ಜಿ ಸುಲ್ತಾನರು ಈ ರಾಜ್ಯವನ್ನು ಗೆದ್ದುಕೊಂಡರು. ರಜಪೂತ ರಾಜರಲ್ಲಿನ ಆಂತರಿಕ ದ್ವೇಷ ಮತ್ತು ಒಗ್ಗಟ್ಟಿನ ಕೊರತೆಯು ಅವರ ಆಳ್ವಿಕೆಯ ಅಂತ್ಯಕ್ಕೆ ಕಾರಣವಾಯಿತು.",
+      "display": {
+        "title": "ಚಂದೇಲರ ಪತನ",
+        "markdown": "ಅಂತಿಮವಾಗಿ, ಖಿಲ್ಜಿ ಸುಲ್ತಾನರು ಈ ರಾಜ್ಯವನ್ನು ಗೆದ್ದುಕೊಂಡರು.\nರಜಪೂತ ರಾಜರಲ್ಲಿನ ಆಂತರಿಕ ದ್ವೇಷ ಮತ್ತು ಒಗ್ಗಟ್ಟಿನ ಕೊರತೆಯು ಅವರ ಆಳ್ವಿಕೆಯ ಅಂತ್ಯಕ್ಕೆ ಕಾರಣವಾಯಿತು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "placeholder",
+        "alt_text": "ಚಂದೇಲರ ಪತನದ ಕಾರಣಗಳು",
+        "detailed_description": "Cause-effect diagram: 1. ರಜಪೂತ ರಾಜರ ಆಂತರಿಕ ದ್ವೇಷ + ಒಗ್ಗಟ್ಟಿನ ಕೊರತೆ → 2. ಚಂದೇಲರ ಆಳ್ವಿಕೆಯ ಅಂತ್ಯ → 3. ಖಿಲ್ಜಿ ಸುಲ್ತಾನರ ವಿಜಯ",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_right_visual",
+      "animation": {
+        "pause_after": 0.5
+      }
+    }
+  ]
+}

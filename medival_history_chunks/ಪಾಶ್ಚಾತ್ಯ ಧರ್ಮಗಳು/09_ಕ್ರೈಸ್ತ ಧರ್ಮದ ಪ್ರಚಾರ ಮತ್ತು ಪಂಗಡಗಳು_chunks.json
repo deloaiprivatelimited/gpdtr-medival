@@ -1,0 +1,50 @@
+{
+  "chapter_title": "ಪಾಶ್ಚಾತ್ಯ ಧರ್ಮಗಳು",
+  "module_id": "MED_ಪಾಶ್ಚಾತ್ಯ__09",
+  "module_title": "ಕ್ರೈಸ್ತ ಧರ್ಮದ ಪ್ರಚಾರ ಮತ್ತು ಪಂಗಡಗಳು",
+  "target_exam": "GPSTR",
+  "chunks": [
+    {
+      "chunk_id": "1",
+      "order": 1,
+      "chunk_type": "event_analysis",
+      "script": "ಯೇಸುವನ್ನು ಶಿಲುಬೆಗೇರಿಸಿದ ನಂತರ, ಚಕ್ರವರ್ತಿ ಕಾನ್‌ಸ್ಟಾಂಟೈನ್‌ನ ಆಳ್ವಿಕೆಯಲ್ಲಿ ಕ್ರೈಸ್ತ ಧರ್ಮವು ರೋಮ್‌ನ ರಾಜ್ಯಧರ್ಮವಾಯಿತು. ಇದು ಯುರೋಪಿನಾದ್ಯಂತ ಹರಡಲು ಕಾರಣವಾಯಿತು. ಬೈಬಲ್ ಕ್ರೈಸ್ತರ ಪವಿತ್ರ ಗ್ರಂಥವಾಗಿದೆ.",
+      "display": {
+        "title": "ಕ್ರೈಸ್ತ ಧರ್ಮದ ಪ್ರಚಾರ",
+        "markdown": "ಯೇಸುವನ್ನು ಶಿಲುಬೆಗೇರಿಸಿದ ನಂತರ ಕ್ರೈಸ್ತ ಧರ್ಮವು ರೋಮ್‌ನ ರಾಜ್ಯಧರ್ಮವಾಯಿತು.\nಇದು ಯುರೋಪಿನಾದ್ಯಂತ ಹರಡಲು ಕಾರಣವಾಯಿತು.\nಬೈಬಲ್ ಕ್ರೈಸ್ತರ ಪವಿತ್ರ ಗ್ರಂಥವಾಗಿದೆ.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "2",
+      "order": 2,
+      "chunk_type": "concept_explanation",
+      "script": "ಹದಿನಾರನೇ ಶತಮಾನದಲ್ಲಿ, ರೋಮನ್ ಕ್ಯಾಥೋಲಿಕ್ ಚರ್ಚ್‌ನ ಪ್ರಾಬಲ್ಯದ ವಿರುದ್ಧ ಮಾರ್ಟಿನ್ ಲೂಥರ್ ನೇತೃತ್ವದಲ್ಲಿ ಜರ್ಮನಿಯಲ್ಲಿ ಸುಧಾರಣಾ ಚಳವಳಿ ಪ್ರಾರಂಭವಾಯಿತು. ಇದರ ಫಲವಾಗಿ 'ಪ್ರೊಟೆಸ್ಟೆಂಟ್' ಎಂಬ ಹೊಸ ಪಂಗಡ ಹುಟ್ಟಿಕೊಂಡಿತು. ಹೀಗಾಗಿ, ಕ್ರೈಸ್ತ ಧರ್ಮದಲ್ಲಿ ಕ್ಯಾಥೋಲಿಕರು ಮತ್ತು ಪ್ರೊಟೆಸ್ಟೆಂಟರು ಎಂಬ ಎರಡು ಪ್ರಮುಖ ಪಂಗಡಗಳು ಉಂಟಾದವು.",
+      "display": {
+        "title": "ಕ್ರೈಸ್ತ ಧರ್ಮದ ಪಂಗಡಗಳು",
+        "markdown": "ಹದಿನಾರನೇ ಶತಮಾನದಲ್ಲಿ ಸುಧಾರಣಾ ಚಳವಳಿ ಪ್ರಾರಂಭವಾಯಿತು.\nಮಾರ್ಟಿನ್ ಲೂಥರ್ ನೇತೃತ್ವದಲ್ಲಿ ಪ್ರೊಟೆಸ್ಟೆಂಟ್ ಪಂಗಡ ಹುಟ್ಟಿಕೊಂಡಿತು.\nಕ್ರೈಸ್ತ ಧರ್ಮದಲ್ಲಿ ಕ್ಯಾಥೋಲಿಕರು ಮತ್ತು ಪ್ರೊಟೆಸ್ಟೆಂಟರು ಎಂಬ ಎರಡು ಪ್ರಮುಖ ಪಂಗಡಗಳು ಉಂಟಾದವು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "placeholder",
+        "alt_text": "ಕ್ರೈಸ್ತ ಧರ್ಮದ ಪಂಗಡಗಳ ವಿಭಾಗ",
+        "detailed_description": "A hierarchical diagram showing Christianity splitting into two main branches: Catholic and Protestant. The Protestant branch emerges from the Reformation led by Martin Luther in the 16th century.",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_right_visual",
+      "animation": {
+        "pause_after": 0.5
+      }
+    }
+  ]
+}

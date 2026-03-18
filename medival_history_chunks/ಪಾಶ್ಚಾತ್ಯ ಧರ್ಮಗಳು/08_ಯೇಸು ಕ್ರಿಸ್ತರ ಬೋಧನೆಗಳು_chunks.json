@@ -1,0 +1,92 @@
+{
+  "chapter_title": "ಪಾಶ್ಚಾತ್ಯ ಧರ್ಮಗಳು",
+  "module_id": "MED_ಪಾಶ್ಚಾತ್ಯ__08",
+  "module_title": "ಯೇಸು ಕ್ರಿಸ್ತರ ಬೋಧನೆಗಳು",
+  "target_exam": "GPSTR",
+  "chunks": [
+    {
+      "chunk_id": "1",
+      "order": 1,
+      "chunk_type": "intro",
+      "script": "ಯೇಸು ಕ್ರಿಸ್ತರ ಬೋಧನೆಗಳು ಸರಳವಾಗಿದ್ದು, ಕಥೆ ಮತ್ತು ದೃಷ್ಟಾಂತಗಳ ಮೂಲಕ ತಿಳಿಸಲ್ಪಟ್ಟಿವೆ. ಅವುಗಳ ಸಾರಾಂಶ ಹೀಗಿದೆ.",
+      "display": {
+        "title": "ಯೇಸು ಕ್ರಿಸ್ತರ ಬೋಧನೆಗಳ ಪರಿಚಯ",
+        "markdown": "ಯೇಸು ಕ್ರಿಸ್ತರ ಬೋಧನೆಗಳು ಸರಳವಾಗಿವೆ\nಕಥೆ ಮತ್ತು ದೃಷ್ಟಾಂತಗಳ ಮೂಲಕ ತಿಳಿಸಲ್ಪಟ್ಟಿವೆ\nಅವುಗಳ ಸಾರಾಂಶ ಹೀಗಿದೆ",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "2",
+      "order": 2,
+      "chunk_type": "concept_explanation",
+      "script": "ದೇವರು ಒಬ್ಬನೇ, ಆತ ದಯಾಮಯಿ ಮತ್ತು ಸರ್ವ ಜೀವರಾಶಿಗಳ ತಂದೆ. ಎಲ್ಲರಲ್ಲಿ ಸಹೋದರತ್ವದ ಭಾವನೆ ಇರಬೇಕು.",
+      "display": {
+        "title": "ದೇವರ ಸ್ವರೂಪ ಮತ್ತು ಸಹೋದರತ್ವ",
+        "markdown": "ದೇವರು ಒಬ್ಬನೇ\nಆತ ದಯಾಮಯಿ\nಸರ್ವ ಜೀವರಾಶಿಗಳ ತಂದೆ\nಎಲ್ಲರಲ್ಲಿ ಸಹೋದರತ್ವದ ಭಾವನೆ ಇರಬೇಕು",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "3",
+      "order": 3,
+      "chunk_type": "concept_explanation",
+      "script": "ಕಷ್ಟದಲ್ಲಿರುವವರನ್ನು ಪ್ರೀತಿಸುವುದು ದೇವರನ್ನು ಪ್ರೀತಿಸಿದಂತೆ. ಇತರರಿಂದ ಏನನ್ನೂ ಬಯಸದೆ ಅವರ ಸೇವೆ ಮಾಡಬೇಕು. ಮಾನವನ ಸೇವೆ ದೇವರ ಸೇವೆಗೆ ಸಮಾನ.",
+      "display": {
+        "title": "ಪ್ರೀತಿ ಮತ್ತು ಸೇವೆಯ ಮಹತ್ವ",
+        "markdown": "ಕಷ್ಟದಲ್ಲಿರುವವರನ್ನು ಪ್ರೀತಿಸುವುದು ದೇವರನ್ನು ಪ್ರೀತಿಸಿದಂತೆ\nಇತರರಿಂದ ಏನನ್ನೂ ಬಯಸದೆ ಅವರ ಸೇವೆ ಮಾಡಬೇಕು\nಮಾನವನ ಸೇವೆ ದೇವರ ಸೇವೆಗೆ ಸಮಾನ",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "4",
+      "order": 4,
+      "chunk_type": "concept_explanation",
+      "script": "ಮನುಷ್ಯ ತನ್ನ ತಪ್ಪಿಗೆ ಪಶ್ಚಾತ್ತಾಪಪಟ್ಟರೆ ದೇವರು ಕ್ಷಮಿಸುತ್ತಾನೆ. ನಿನ್ನ ಶತ್ರುವನ್ನು ಪ್ರೀತಿಸು ಮತ್ತು ನಿನಗೆ ಕೆಡುಕನ್ನು ಬಯಸುವವರಿಗೂ ಒಳ್ಳೆಯದನ್ನು ಬಯಸು.",
+      "display": {
+        "title": "ಪಶ್ಚಾತ್ತಾಪ ಮತ್ತು ಕ್ಷಮೆ",
+        "markdown": "ಮನುಷ್ಯ ತನ್ನ ತಪ್ಪಿಗೆ ಪಶ್ಚಾತ್ತಾಪಪಟ್ಟರೆ ದೇವರು ಕ್ಷಮಿಸುತ್ತಾನೆ\nನಿನ್ನ ಶತ್ರುವನ್ನು ಪ್ರೀತಿಸು\nನಿನಗೆ ಕೆಡುಕನ್ನು ಬಯಸುವವರಿಗೂ ಒಳ್ಳೆಯದನ್ನು ಬಯಸು",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    }
+  ]
+}

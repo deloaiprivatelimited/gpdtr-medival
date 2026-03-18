@@ -1,0 +1,71 @@
+{
+  "chapter_title": "ಪಾಶ್ಚಾತ್ಯ ಧರ್ಮಗಳು",
+  "module_id": "MED_ಪಾಶ್ಚಾತ್ಯ__06",
+  "module_title": "ಕ್ರೈಸ್ತ ಧರ್ಮ: ಯೇಸು ಕ್ರಿಸ್ತರ ಜನನ ಮತ್ತು ದೀಕ್ಷೆ",
+  "target_exam": "GPSTR",
+  "chunks": [
+    {
+      "chunk_id": "1",
+      "order": 1,
+      "chunk_type": "concept_explanation",
+      "script": "ಯೇಸು ಕ್ರಿಸ್ತರ ಜನನ ಜ್ಯೂಡಿಯಾ ಪ್ರಾಂತ್ಯದ ಜೆರುಸಲೆಂ ಸಮೀಪದ ಬೆತ್ಲೆಹೆಮ್ ಎಂಬಲ್ಲಿ ಆಯಿತು. ಅವರ ತಂದೆ-ತಾಯಿ ಜೋಸೆಫ್ ಮತ್ತು ಮೇರಿ.",
+      "display": {
+        "title": "ಯೇಸು ಕ್ರಿಸ್ತರ ಜನನ",
+        "markdown": "ಯೇಸು ಕ್ರಿಸ್ತರ ಜನನ ಜ್ಯೂಡಿಯಾ ಪ್ರಾಂತ್ಯದ ಜೆರುಸಲೆಂ ಸಮೀಪದ ಬೆತ್ಲೆಹೆಮ್ ಎಂಬಲ್ಲಿ ಆಯಿತು.\nಅವರ ತಂದೆ-ತಾಯಿ ಜೋಸೆಫ್ ಮತ್ತು ಮೇರಿ.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "2",
+      "order": 2,
+      "chunk_type": "concept_explanation",
+      "script": "ಆ ಕಾಲದಲ್ಲಿ, ಯಹೂದಿಗಳು ತಮ್ಮನ್ನು ಕಷ್ಟಗಳಿಂದ ಪಾರುಮಾಡುವ ಮಸೀಹ ಅಥವಾ ಮಹಾರಕ್ಷಕನೊಬ್ಬನ ಆಗಮನಕ್ಕಾಗಿ ಕಾಯುತ್ತಿದ್ದರು.",
+      "display": {
+        "title": "ಯಹೂದಿಗಳ ನಿರೀಕ್ಷೆ",
+        "markdown": "ಆ ಕಾಲದಲ್ಲಿ, ಯಹೂದಿಗಳು ತಮ್ಮನ್ನು ಕಷ್ಟಗಳಿಂದ ಪಾರುಮಾಡುವ ಮಸೀಹ ಅಥವಾ ಮಹಾರಕ್ಷಕನೊಬ್ಬನ ಆಗಮನಕ್ಕಾಗಿ ಕಾಯುತ್ತಿದ್ದರು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "3",
+      "order": 3,
+      "chunk_type": "concept_explanation",
+      "script": "ಯೇಸು ತಮ್ಮ ಮೂವತ್ತನೇ ವಯಸ್ಸಿನಲ್ಲಿ ಜಾನ್ ಎಂಬ ಧಾರ್ಮಿಕ ಪ್ರವರ್ತಕರಿಂದ ದೀಕ್ಷಾ ಸ್ನಾನ ಪಡೆದರು. ಆಗ ಜಾನ್, ಯೇಸುವನ್ನು ಮಸೀಹ ಎಂದು ಘೋಷಿಸಿದರು.",
+      "display": {
+        "title": "ಯೇಸುವಿನ ದೀಕ್ಷೆ",
+        "markdown": "ಯೇಸು ತಮ್ಮ ಮೂವತ್ತನೇ ವಯಸ್ಸಿನಲ್ಲಿ ಜಾನ್ ಎಂಬ ಧಾರ್ಮಿಕ ಪ್ರವರ್ತಕರಿಂದ ದೀಕ್ಷಾ ಸ್ನಾನ ಪಡೆದರು.\nಆಗ ಜಾನ್, ಯೇಸುವನ್ನು ಮಸೀಹ ಎಂದು ಘೋಷಿಸಿದರು.",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.5
+      }
+    }
+  ]
+}

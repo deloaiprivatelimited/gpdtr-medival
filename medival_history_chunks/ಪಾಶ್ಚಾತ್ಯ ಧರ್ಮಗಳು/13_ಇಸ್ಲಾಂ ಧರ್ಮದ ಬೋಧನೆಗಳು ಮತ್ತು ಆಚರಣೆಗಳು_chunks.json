@@ -1,0 +1,134 @@
+{
+  "chapter_title": "ಪಾಶ್ಚಾತ್ಯ ಧರ್ಮಗಳು",
+  "module_id": "MED_ಪಾಶ್ಚಾತ್ಯ__13",
+  "module_title": "ಇಸ್ಲಾಂ ಧರ್ಮದ ಬೋಧನೆಗಳು ಮತ್ತು ಆಚರಣೆಗಳು",
+  "target_exam": "GPSTR",
+  "chunks": [
+    {
+      "chunk_id": "1",
+      "order": 1,
+      "chunk_type": "definition",
+      "script": "'ಇಸ್ಲಾಂ' ಎಂದರೆ ಏಕದೇವನಿಗೆ ಶರಣಾಗುವುದು ಮತ್ತು 'ಮುಸ್ಲಿಂ' ಎಂದರೆ ದೇವರ ಅನುಯಾಯಿ ಎಂದರ್ಥ. ಈ ಧರ್ಮದ ಪ್ರಮುಖ ಬೋಧನೆಗಳು ಪ್ರಾಮಾಣಿಕ ಮತ್ತು ನೀತಿಯುತ ಜೀವನ, ಬಡವರ ಬಗ್ಗೆ ಕರುಣೆ ಹಾಗೂ ಮಹಿಳೆಯರ ಬಗ್ಗೆ ಗೌರವವನ್ನು ಸಾರುತ್ತವೆ. ಇಸ್ಲಾಂನಲ್ಲಿ ಐದು ಪ್ರಮುಖ ಆಚರಣೆಗಳಿವೆ, ಇವನ್ನು 'ಇಸ್ಲಾಂನ ಆಧಾರಸ್ತಂಭಗಳು' ಎನ್ನುತ್ತಾರೆ.",
+      "display": {
+        "title": "ಇಸ್ಲಾಂ ಧರ್ಮದ ಅರ್ಥ ಮತ್ತು ಮೂಲ ಬೋಧನೆಗಳು",
+        "markdown": "• 'ಇಸ್ಲಾಂ' ಎಂದರೆ ಏಕದೇವನಿಗೆ ಶರಣಾಗುವುದು\n• 'ಮುಸ್ಲಿಂ' ಎಂದರೆ ದೇವರ ಅನುಯಾಯಿ\n• ಪ್ರಾಮಾಣಿಕ ಮತ್ತು ನೀತಿಯುತ ಜೀವನ\n• ಬಡವರ ಬಗ್ಗೆ ಕರುಣೆ ಹಾಗೂ ಮಹಿಳೆಯರ ಬಗ್ಗೆ ಗೌರವ",
+        "equations": []
+      },
+      "visual": {
+        "type": "placeholder",
+        "alt_text": "ಇಸ್ಲಾಂ ಧರ್ಮದ ಮೂಲ ಅರ್ಥ ಮತ್ತು ಆಧಾರಸ್ತಂಭಗಳ ವರ್ಣನಾತ್ಮಕ ಚಿತ್ರಣ",
+        "detailed_description": "A vertical hierarchy showing: 'ಇಸ್ಲಾಂ' (Submission to one God) at the top, branching to 'ಮುಸ್ಲಿಂ' (Follower of God), and below, three branches for: Honest and moral life, Compassion towards the poor, Respect for women. At the base, a box labeled 'ಐದು ಪ್ರಮುಖ ಆಚರಣೆಗಳು' (Five Pillars of Islam).",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_right_visual",
+      "animation": {
+        "pause_after": 0.5
+      }
+    },
+    {
+      "chunk_id": "2",
+      "order": 2,
+      "chunk_type": "structure_explanation",
+      "script": "ಮೊದಲನೆಯದು, ಕಲೀಮಾ. ಅಂದರೆ, ಅಲ್ಲಾನಲ್ಲಿ ಮಾತ್ರ ನಂಬಿಕೆ ಇಡುವುದು.",
+      "display": {
+        "title": "ಪ್ರಥಮ ಆಧಾರಸ್ತಂಭ: ಕಲೀಮಾ",
+        "markdown": "• ಮೊದಲನೆಯದು, ಕಲೀಮಾ\n• ಅಲ್ಲಾನಲ್ಲಿ ಮಾತ್ರ ನಂಬಿಕೆ ಇಡುವುದು",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.3
+      }
+    },
+    {
+      "chunk_id": "3",
+      "order": 3,
+      "chunk_type": "structure_explanation",
+      "script": "ಎರಡನೆಯದು, ನಮಾಜ್. ಅಂದರೆ, ದಿನಕ್ಕೆ ಐದು ಬಾರಿ ಪ್ರಾರ್ಥನೆ ಸಲ್ಲಿಸುವುದು.",
+      "display": {
+        "title": "ದ್ವಿತೀಯ ಆಧಾರಸ್ತಂಭ: ನಮಾಜ್",
+        "markdown": "• ಎರಡನೆಯದು, ನಮಾಜ್\n• ದಿನಕ್ಕೆ ಐದು ಬಾರಿ ಪ್ರಾರ್ಥನೆ ಸಲ್ಲಿಸುವುದು",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.3
+      }
+    },
+    {
+      "chunk_id": "4",
+      "order": 4,
+      "chunk_type": "structure_explanation",
+      "script": "ಮೂರನೆಯದು, ರೋಜಾ. ಅಂದರೆ, ರಂಜಾನ್ ತಿಂಗಳಲ್ಲಿ ಉಪವಾಸ ಮಾಡುವುದು.",
+      "display": {
+        "title": "ತೃತೀಯ ಆಧಾರಸ್ತಂಭ: ರೋಜಾ",
+        "markdown": "• ಮೂರನೆಯದು, ರೋಜಾ\n• ರಂಜಾನ್ ತಿಂಗಳಲ್ಲಿ ಉಪವಾಸ ಮಾಡುವುದು",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.3
+      }
+    },
+    {
+      "chunk_id": "5",
+      "order": 5,
+      "chunk_type": "structure_explanation",
+      "script": "ನಾಲ್ಕನೆಯದು, ಜಕಾತ್. ಅಂದರೆ, ಆದಾಯದ ಒಂದು ಭಾಗವನ್ನು ಬಡವರಿಗೆ ದಾನ ಮಾಡುವುದು.",
+      "display": {
+        "title": "ಚತುರ್ಥ ಆಧಾರಸ್ತಂಭ: ಜಕಾತ್",
+        "markdown": "• ನಾಲ್ಕನೆಯದು, ಜಕಾತ್\n• ಆದಾಯದ ಒಂದು ಭಾಗವನ್ನು ಬಡವರಿಗೆ ದಾನ ಮಾಡುವುದು",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.3
+      }
+    },
+    {
+      "chunk_id": "6",
+      "order": 6,
+      "chunk_type": "structure_explanation",
+      "script": "ಮತ್ತು ಐದನೆಯದು, ಹಜ್. ಅಂದರೆ, ಜೀವನದಲ್ಲಿ ಒಮ್ಮೆಯಾದರೂ ಮೆಕ್ಕಾ ಯಾತ್ರೆ ಕೈಗೊಳ್ಳುವುದು.",
+      "display": {
+        "title": "ಪಂಚಮ ಆಧಾರಸ್ತಂಭ: ಹಜ್",
+        "markdown": "• ಐದನೆಯದು, ಹಜ್\n• ಜೀವನದಲ್ಲಿ ಒಮ್ಮೆಯಾದರೂ ಮೆಕ್ಕಾ ಯಾತ್ರೆ ಕೈಗೊಳ್ಳುವುದು",
+        "equations": []
+      },
+      "visual": {
+        "type": "none",
+        "alt_text": "",
+        "detailed_description": "",
+        "future_asset_id": ""
+      },
+      "layout": "left_text_only",
+      "animation": {
+        "pause_after": 0.3
+      }
+    }
+  ]
+}
